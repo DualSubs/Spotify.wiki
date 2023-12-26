@@ -5,6 +5,7 @@
   详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#功能列表)
 
 ## 使用说明
+  * 拥有歌词的歌曲，点击歌词面板右上角的`翻译`按钮即可显示双语歌词
   详见[🍿 DualSubs: 🎦 Universal#使用说明](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#使用说明)
 
 ## 安装链接
