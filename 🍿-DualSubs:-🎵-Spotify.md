@@ -21,6 +21,7 @@
     * 🆕点击一键安装(Shadowrocket): [DualSubs.Spotify.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.sgmodule "🍿️ DualSubs: 🎵 Spotify")
     * `模块`链接: [DualSubs.Spotify.sgmodule](../raw/main/modules/DualSubs.Spotify.sgmodule "🍿️ DualSubs: 🎵 Spotify")
   * Stash:
+      * 🆕点击一键安装: [DualSubs.Spotify.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Spotify/raw/main/plugin/DualSubs.Spotify.stoverride "🍿 DualSubs: 🎵 Spotify")
     * `覆写`链接: [DualSubs.Spotify.stoverride](../raw/main/modules/DualSubs.Spotify.stoverride "🍿️ DualSubs: 🎵 Spotify")
 
 ## 更新日志
