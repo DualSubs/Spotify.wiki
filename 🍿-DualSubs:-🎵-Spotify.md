@@ -13,7 +13,7 @@
     * 🆕点击一键安装: [DualSubs.Spotify.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.plugin "🍿️ DualSubs: 🎵 Spotify") 
     * `插件`链接: [DualSubs.Spotify.plugin](../raw/main/modules/DualSubs.Spotify.plugin "🍿️ DualSubs: 🎵 Spotify")
   * Quantumult X:
-    * 🆕点击一键安装: [DualSubs.Spotify.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FSpotify%2Fmain%2Fmodules%2FDualSubs.Spotify.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%87%B3%20Spotify%22%5D%7D "🍿️ DualSubs: 🎵 Spotify")
+    * 🆕点击一键安装: [DualSubs.Spotify.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FSpotify%2Fmain%2Fmodules%2FDualSubs.Spotify.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%8E%B5%20Spotify%22%5D%7D "🍿️ DualSubs: 🎵 Spotify")
     * `重写`链接: [DualSubs.Spotify.snippet](../raw/main/modules/DualSubs.Spotify.snippet "🍿️ DualSubs: 🎵 Spotify")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [DualSubs.Spotify.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.sgmodule "🍿️ DualSubs: 🎵 Spotify")
