@@ -25,7 +25,7 @@
       * 🆕点击一键安装: [DualSubs.Spotify.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Spotify/raw/main/modules/DualSubs.Spotify.stoverride "🍿 DualSubs: 🎵 Spotify")
     * `覆写`链接: [DualSubs.Spotify.stoverride](../raw/main/modules/DualSubs.Spotify.stoverride "🍿️ DualSubs: 🎵 Spotify")
 ### 🆕播客语音转译文本翻译
-  * ⚠️转译文本量巨大，30分钟播客文本量相当于一部3小时的电影，强烈建议使用`Microsoft Translate`翻译等其他付费API进行翻译，否则大概率会造成请求失败
+  * ⚠️转译文本量巨大，30分钟播客文本量相当于一部3小时的电影，强烈建议使用`Microsoft Translate`或其他付费API进行翻译，否则大概率会造成请求失败
   * Loon:
     * 🆕点击一键安装: [DualSubs.Spotify.Transcripts.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.Transcripts.plugin "🍿️ DualSubs: 🎵 Spotify Transcripts") 
     * `插件`链接: [DualSubs.Spotify.Transcripts.plugin](../raw/main/modules/DualSubs.Spotify.Transcripts.plugin "🍿️ DualSubs: 🎵 Spotify Transcripts")
