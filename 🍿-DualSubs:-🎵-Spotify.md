@@ -28,7 +28,7 @@
   * ⚠️转译文本量巨大，30分钟播客文本量相当于一部3小时的电影，强烈建议使用`Microsoft Translate`翻译等其他付费API进行翻译，否则大概率会造成请求失败
   * Loon:
     * 🆕点击一键安装: [DualSubs.Spotify.Transcripts.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.Transcripts.plugin "🍿️ DualSubs: 🎵 Spotify Transcripts") 
-    * `插件`链接: [DualSubs.Spotify.plugin](../raw/main/modules/DualSubs.Spotify.Transcripts.plugin "🍿️ DualSubs: 🎵 Spotify Transcripts")
+    * `插件`链接: [DualSubs.Spotify.Transcripts.plugin](../raw/main/modules/DualSubs.Spotify.Transcripts.plugin "🍿️ DualSubs: 🎵 Spotify Transcripts")
   * Quantumult X:
     * 🆕点击一键安装: [DualSubs.Spotify.Transcripts.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FSpotify%2Fmain%2Fmodules%2FDualSubs.Spotify.Transcripts.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%8E%B5%20Spotify%20Transcripts%22%5D%7D "🍿️ DualSubs: 🎵 Spotify Transcripts")
     * `重写`链接: [DualSubs.Spotify.Transcripts.snippet](../raw/main/modules/DualSubs.Spotify.Transcripts.snippet "🍿️ DualSubs: 🎵 Spotify Transcripts")
