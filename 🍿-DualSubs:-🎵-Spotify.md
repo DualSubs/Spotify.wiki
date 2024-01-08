@@ -43,4 +43,4 @@
 
 
 ## 更新日志
-  详见[🍿 DualSubs: 🎦 Universal#更新日志](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#更新日志)
+  * 翻译功能：详见[🍿 DualSubs: 🎦 Universal#更新日志](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#更新日志)
