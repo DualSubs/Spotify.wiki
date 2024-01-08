@@ -1,11 +1,13 @@
 ## 简介
-  详见[🍿 DualSubs: 🎦 Universal#简介](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#简介)
+  * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#简介](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#简介)
+  * 外部歌词功能：自动为无歌词的歌曲补全歌词，来源为用户自选的第三方音乐API（默认为 `网易云音乐 Node.js API`）
 
 ## 功能列表
-  详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#功能列表)
+  * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#功能列表)
+  * 外部歌词功能：在第三方平台上检索对应的歌曲歌词，转换为Spotify格式并输出
 
 ## 使用说明
-  详见[🍿 DualSubs: 🎦 Universal#使用说明](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#使用说明)
+  * 开箱即用
   * App: 拥有歌词的歌曲，点击歌词面板右上角的`翻译`按钮即可显示双语歌词
   * Web: 拥有歌词的歌曲，歌词直接显示为双语
 
