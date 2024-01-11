@@ -25,7 +25,7 @@
     * `重写`链接: [DualSubs.Spotify.snippet](../raw/main/modules/DualSubs.Spotify.snippet "🍿️ DualSubs: 🎵 Spotify")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [DualSubs.Spotify.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.sgmodule "🍿️ DualSubs: 🎵 Spotify")
-    * ✅`Surge`需要 iOS 5.21.0 (3021) 或 macOS 5.4.4 (2551)及以上版本
+    * ✅`Surge`需要 iOS 5.21.0 (3021) 或 macOS 5.4.4 (2551) 及以上版本
     * `模块`链接: [DualSubs.Spotify.sgmodule](../raw/main/modules/DualSubs.Spotify.sgmodule "🍿️ DualSubs: 🎵 Spotify")
   * Stash:
       * 🆕点击一键安装: [DualSubs.Spotify.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Spotify/raw/main/modules/DualSubs.Spotify.stoverride "🍿 DualSubs: 🎵 Spotify")
