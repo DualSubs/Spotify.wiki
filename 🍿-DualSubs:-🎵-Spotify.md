@@ -5,6 +5,8 @@
 ## 功能列表
   * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#功能列表)
   * 外部歌词功能：在第三方平台上检索对应的歌曲歌词，转换为Spotify格式并输出
+    * 网易云音乐 Node.js API
+    * QQ 音乐（官方）
 
 ## 使用说明
   * 开箱即用
