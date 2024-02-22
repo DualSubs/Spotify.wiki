@@ -1,11 +1,12 @@
 ## 简介
   * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#简介](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#简介)
-  * 外部歌词功能：自动为无歌词的歌曲补全歌词，来源为用户自选的第三方音乐API（默认为 `网易云音乐 Node.js API`）
+  * 外部歌词功能：自动为无歌词的歌曲补全歌词，来源为用户自选的第三方音乐API（默认为 `网易云音乐`）
 
 ## 功能列表
   * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#功能列表)
   * 外部歌词功能：在第三方平台上检索对应的歌曲歌词，转换为Spotify格式并输出
-    * 网易云音乐 Node.js API
+    * 网易云音乐（官方，支持逐字歌词）
+    * 网易云音乐 Node.js API（支持逐字歌词）
     * QQ 音乐（官方）
 
 ## 使用说明
@@ -14,7 +15,7 @@
   * Web: 拥有歌词的歌曲，歌词直接显示为双语
 
 ## 安装链接
-### 🆕V0.5版
+### 🆕V1.0版
   * ⚠️不含`播客语音转译文本翻译`，如需要请安装独立模块
   * Loon:
     * 🆕点击一键安装: [DualSubs.Spotify.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.plugin "🍿️ DualSubs: 🎵 Spotify") 
@@ -30,6 +31,8 @@
   * Stash:
       * 🆕点击一键安装: [DualSubs.Spotify.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Spotify/raw/main/modules/DualSubs.Spotify.stoverride "🍿 DualSubs: 🎵 Spotify")
     * `覆写`链接: [DualSubs.Spotify.stoverride](../raw/main/modules/DualSubs.Spotify.stoverride "🍿️ DualSubs: 🎵 Spotify")
+  * Egern:
+    * `覆写`链接: [DualSubs.Spotify.yaml](../raw/main/modules/DualSubs.Spotify.yaml "🍿️ DualSubs: 🎵 Spotify")
 ### 🆕播客语音转译文本翻译
   * ⚠️转译文本量巨大，30分钟播客文本量相当于一部3小时的电影，强烈建议使用`Microsoft Translate`或其他付费API进行翻译，否则大概率会造成请求失败
   * Loon:
