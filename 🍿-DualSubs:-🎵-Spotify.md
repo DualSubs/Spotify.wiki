@@ -48,6 +48,5 @@
       * 🆕点击一键安装: [DualSubs.Spotify.Transcripts.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Spotify/raw/main/modules/DualSubs.Spotify.Transcripts.stoverride "🍿 DualSubs: 🎵 Spotify Transcripts")
     * `覆写`链接: [DualSubs.Spotify.Transcripts.stoverride](../raw/main/modules/DualSubs.Spotify.Transcripts.stoverride "🍿️ DualSubs: 🎵 Spotify Transcripts")
 
-
 ## 更新日志
   * 翻译功能：详见[🍿 DualSubs: 🎦 Universal#更新日志](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#更新日志)
