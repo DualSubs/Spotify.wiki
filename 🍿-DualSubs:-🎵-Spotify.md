@@ -32,7 +32,7 @@
       * 🆕点击一键安装: [DualSubs.Spotify.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Spotify/raw/main/modules/DualSubs.Spotify.stoverride "🍿 DualSubs: 🎵 Spotify")
     * `覆写`链接: [DualSubs.Spotify.stoverride](../raw/main/modules/DualSubs.Spotify.stoverride "🍿️ DualSubs: 🎵 Spotify")
   * Egern:
-    * `覆写`链接: [DualSubs.Spotify.yaml](../raw/main/modules/DualSubs.Spotify.yaml "🍿️ DualSubs: 🎵 Spotify")
+    * `模块`链接: [DualSubs.Spotify.yaml](../raw/main/modules/DualSubs.Spotify.yaml "🍿️ DualSubs: 🎵 Spotify")
 ### 🆕播客语音转译文本翻译
   * ⚠️转译文本量巨大，30分钟播客文本量相当于一部3小时的电影，强烈建议使用`Microsoft Translate`或其他付费API进行翻译，否则大概率会造成请求失败
   * Loon:
