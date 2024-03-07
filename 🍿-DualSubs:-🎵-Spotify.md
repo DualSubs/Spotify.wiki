@@ -15,18 +15,18 @@
   * Web: 拥有歌词的歌曲，歌词直接显示为双语
 
 ## 安装链接
-### 🆕V1.0版
+### 🆕V1.x版
   * ⚠️不含`播客语音转译文本翻译`，如需要请安装独立模块
   * Loon:
     * 🆕点击一键安装: [DualSubs.Spotify.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.plugin "🍿️ DualSubs: 🎵 Spotify") 
     * `插件`链接: [DualSubs.Spotify.plugin](../raw/main/modules/DualSubs.Spotify.plugin "🍿️ DualSubs: 🎵 Spotify")
   * Quantumult X:
-    * ☑️因`Quantumult X`功能限制，仅支持`翻译器`翻译歌词，不支持`外部源`歌词检索功能
+    * ☑️`Quantumult X` 1.4.x 仅支持`翻译器`翻译歌词，不支持`外部源`歌词检索功能
+    * ✅`Quantumult X`完整支持需要 1.5.0 (824) 及以上版本
     * 🆕点击一键安装: [DualSubs.Spotify.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FSpotify%2Fmain%2Fmodules%2FDualSubs.Spotify.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%8E%B5%20Spotify%22%5D%7D "🍿️ DualSubs: 🎵 Spotify")
     * `重写`链接: [DualSubs.Spotify.snippet](../raw/main/modules/DualSubs.Spotify.snippet "🍿️ DualSubs: 🎵 Spotify")
-  * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [DualSubs.Spotify.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.sgmodule "🍿️ DualSubs: 🎵 Spotify")
-    * ✅`Surge`需要 iOS 5.21.0 (3021) 或 macOS 5.4.4 (2551) 及以上版本
+  * Surge:
+    * ✅`Surge`完整支持需要 iOS 5.21.0 (3021) 或 macOS 5.4.4 (2551) 及以上版本
     * 🆕点击一键安装(Surge): [DualSubs.Spotify.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/DualSubs/Spotify/raw/main/modules/DualSubs.Spotify.sgmodule "🍿 DualSubs: 🎵 Spotify")
     * `模块`链接: [DualSubs.Spotify.sgmodule](../raw/main/modules/DualSubs.Spotify.sgmodule "🍿️ DualSubs: 🎵 Spotify")
   * Stash:
@@ -34,6 +34,10 @@
     * `覆写`链接: [DualSubs.Spotify.stoverride](../raw/main/modules/DualSubs.Spotify.stoverride "🍿️ DualSubs: 🎵 Spotify")
   * Egern:
     * `模块`链接: [DualSubs.Spotify.yaml](../raw/main/modules/DualSubs.Spotify.yaml "🍿️ DualSubs: 🎵 Spotify")
+  * Shadowrocket:
+    * ✅`Shadowrocket`需要 iOS 2.2.45 (2165) 及以上版本
+    * 🆕点击一键安装: [DualSubs.Spotify.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Spotify/main/modules/DualSubs.Spotify.srmodule "🍿️ DualSubs: 🎵 Spotify")
+    * `模块`链接: [DualSubs.Spotify.srmodule](../raw/main/modules/DualSubs.Spotify.srmodule "🍿️ DualSubs: 🎵 Spotify")
 ### 🆕播客语音转译文本翻译
   * ⚠️转译文本量巨大，30分钟播客文本量相当于一部3小时的电影，强烈建议使用`Microsoft Translate`或其他付费API进行翻译，否则大概率会造成请求失败
   * Loon:
