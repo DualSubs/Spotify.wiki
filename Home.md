@@ -1,9 +1,9 @@
 ## 简介
-  * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#简介](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#简介)
+  * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#简介](../../Universal/wiki#简介)
   * 外部歌词功能：自动为无歌词的歌曲补全歌词，来源为用户自选的第三方音乐API（默认为 `网易云音乐`）
 
 ## 功能列表
-  * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#功能列表)
+  * 翻译歌词功能：详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki#功能列表)
   * 外部歌词功能：在第三方平台上检索对应的歌曲歌词，转换为Spotify格式并输出
     * 网易云音乐（官方，支持逐字歌词）
     * 网易云音乐 Node.js API（支持逐字歌词）
@@ -54,4 +54,4 @@
     * `覆写`链接: [DualSubs.Spotify.Transcripts.stoverride](../raw/main/modules/DualSubs.Spotify.Transcripts.stoverride "🍿️ DualSubs: 🎵 Spotify Transcripts")
 
 ## 更新日志
-  * 翻译功能：详见[🍿 DualSubs: 🎦 Universal#更新日志](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#更新日志)
+  * 翻译功能：详见[🍿 DualSubs: 🎦 Universal#更新日志](../../Universal/wiki#更新日志)
